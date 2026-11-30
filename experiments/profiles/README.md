@@ -1,0 +1,3 @@
+# Saved boundary profiles
+
+The four-port and five-port programs encode attainable color partitions and routings on labeled terminals, then test whether pieces can be glued. The saved profile libraries allow a later run to reuse the generated states. The five-color obstruction tables contain abstract SAT outcomes. Status 10 is satisfiable and 20 is unsatisfiable for the encoded constraints. A satisfiable assignment alone supplies no graph realizing that assignment. The `wm5` tables came from an exploratory additional separator assumption whose general justification remains open. [Search and independent checks](../../small-width.md) · [Rooted diamond and three-neighbor shapes](../../five_cut_obstructions.cpp)
