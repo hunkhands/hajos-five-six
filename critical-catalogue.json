@@ -1,0 +1,122 @@
+[
+  {
+    "n": 5,
+    "k": 5,
+    "graphs": 1,
+    "file": "crit_5_5.g6",
+    "graph6_sha256": "04003765f09de2f4e929e50b225b2fff590e4f0b9106c3eab308682abdd60944",
+    "paths_sha256": "8cdc25affa8f5596abad0771e21fb098e26a1d786de961d96b6510915a386899"
+  },
+  {
+    "n": 6,
+    "k": 6,
+    "graphs": 1,
+    "file": "crit_6_6.g6",
+    "graph6_sha256": "306fe8bd85b9af3e680a1a00c4755de924c735d1cc24d468d191be5ca3c0305d",
+    "paths_sha256": "45adcae0772dfe40ebe559e6a6c9b714a0b960a1ab67892553ea7537bf2a6f74"
+  },
+  {
+    "n": 7,
+    "k": 5,
+    "graphs": 1,
+    "file": "crit_7_5.g6",
+    "graph6_sha256": "564b6437001734303ba016e840b5de717ed11ce8d5d0d921d0edea9882f03fd8",
+    "paths_sha256": "ded2065081ecce1af71d83972e8697d96301b18bac9d7d06749410a668d3f7c8"
+  },
+  {
+    "n": 8,
+    "k": 5,
+    "graphs": 2,
+    "file": "crit_8_5.g6",
+    "graph6_sha256": "74504d190c9f1315a1d46854b92d4817dec4b43c62f09763e716fd5de3c83a72",
+    "paths_sha256": "f13099cc2622a5ff07182131337f1acfed6468388c773aab8dd3b0c1673a6267"
+  },
+  {
+    "n": 8,
+    "k": 6,
+    "graphs": 1,
+    "file": "crit_8_6.g6",
+    "graph6_sha256": "55e3e846f9791745181a42c1dd30bfa34453d12510e93cd28df0abf83b9181cb",
+    "paths_sha256": "821af31ccfc29914b942841c2fa015e3697719dc90400add9d26479936ede0cc"
+  },
+  {
+    "n": 9,
+    "k": 5,
+    "graphs": 21,
+    "file": "crit_9_5.g6",
+    "graph6_sha256": "faff60b46a1fc8ab13ec9a2b938be437da499df649c98518a93b0e67b87a61b4",
+    "paths_sha256": "fcde9f8947cbea0499801eec3fbed66277908348ea1067eb880a31034c030e97"
+  },
+  {
+    "n": 9,
+    "k": 6,
+    "graphs": 2,
+    "file": "crit_9_6.g6",
+    "graph6_sha256": "a3b87383eb50a6a22323d35844ba21e48de4b9ee9f528d363ea10d96acf7eb69",
+    "paths_sha256": "ca3a47f5751caf019c45485a2bf4804833b60960ede92b34d13fca5bbc35d3d9"
+  },
+  {
+    "n": 10,
+    "k": 5,
+    "graphs": 162,
+    "file": "crit_10_5.g6",
+    "graph6_sha256": "fa8e5dededc3e94956cb005b3dc5e53631d21917e85d5fbce3e8aead26328a97",
+    "paths_sha256": "3421428aaae24a3bb254cdc806662ec69f0eff2113014862faa12cc0785e0915"
+  },
+  {
+    "n": 10,
+    "k": 6,
+    "graphs": 22,
+    "file": "crit_10_6.g6",
+    "graph6_sha256": "2b78b194725a4a28c208bf996e575d43fcb6ce5ca2e0a755012e7e30b16714c3",
+    "paths_sha256": "1ec2d0110e046e2a58b7198280de08260fee8eabbf0ffd6b8aab236dc29b52e5"
+  },
+  {
+    "n": 11,
+    "k": 5,
+    "graphs": 4008,
+    "file": "crit_11_5.g6",
+    "graph6_sha256": "e9c383303affa4a53b6b4454d7becf0e7d78b4e8a685c17ef5027f6ce3f848c4",
+    "paths_sha256": "d2e151fcbdd663864c40a029a79b7cd76e32cb7a20dc55c864a9a8f8d093db8c"
+  },
+  {
+    "n": 11,
+    "k": 6,
+    "graphs": 393,
+    "file": "crit_11_6.g6",
+    "graph6_sha256": "9c118696aa02a36cc8526cf7243ee5927b283b86d14ee545d65591a5b3824093",
+    "paths_sha256": "89bce0e132a5afd980ed64237e926fedf199ea2123990d33a6b8d9e4ad9486c3"
+  },
+  {
+    "n": 12,
+    "k": 5,
+    "graphs": 147753,
+    "file": "crit_12_5.g6",
+    "graph6_sha256": "8556c2547d2ea65b9e866f413b42108e00f963540f6c5b75062864c241239063",
+    "paths_sha256": "e633117ce6250067a606d5d1d71114e3eb087fcb1fd7b5345f954df5f5f41091"
+  },
+  {
+    "n": 12,
+    "k": 6,
+    "graphs": 17036,
+    "file": "crit_12_6.g6",
+    "graph6_sha256": "c2f81aa14e4353167ca9b1becea7abfc426c28ddc5ed38f141f9dd04e02de710",
+    "paths_sha256": "dcdc6849a49da6fc04cfb6d8a5f7b0b7242724b1b049881298a981bed487121e"
+  },
+  {
+    "n": 13,
+    "k": 5,
+    "graphs": 8311809,
+    "file": "crit_13_5.g6.gz",
+    "graph6_sha256": "732a99352f1d654dc4852423fc98dac4a985d081427afb5ccb4f89ed1713726a",
+    "paths_sha256": "eda0de2456e89e8edf8e053af1beb9f2332b840c7a6625cdafdc7b4a900bda7b"
+  },
+  {
+    "n": 13,
+    "k": 6,
+    "graphs": 1479809,
+    "file": "crit_13_6.g6.gz",
+    "graph6_sha256": "64849b59c6e2fad1fb77ade191ebdec3215dfef41933f562b6b95b26be28d07e",
+    "paths_sha256": "7e8b78e649fa2c10b4259840f1c1c8882b50d3f75b63ca8aa150a64feb97d6e7"
+  }
+]
