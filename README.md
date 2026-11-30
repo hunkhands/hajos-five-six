@@ -10,6 +10,8 @@ The critical-graph catalogue has a stored subdivision witness for every one of i
 
 The complete portable copy, including all programs, certificates and the 38 saved parts, is available from the [v1 release](https://github.com/hunkhands/hajos-five-six/releases/tag/v1). The release also offers the research files without the large unfinished search and each of its 38 parts individually. The [file manifest](SHA256SUMS) records SHA-256 digests for the portable copy's individual files.
 
+For a Git clone, assemble the two larger certificates before running the checkers. The two commands and their checksum verification are in the [clone instructions](certificate-parts/README.md). Both release archives already contain the assembled certificates.
+
 ## What a single edge can force
 
 A five-chromatic graph contains the required subdivision whenever it has an edge $xy$ whose deletion lowers its chromatic number and every other vertex is adjacent to $x$ or $y$. The proof works at any order and also gives a six-color result with a clique of three vertices. Lean checked the coloring step. Independently, for **any** edge in a graph with no $K_5$ subdivision, we show that its combined neighborhood has treewidth at most three. A globally smallest five-color counterexample with an edge missing exactly one vertex must have a vertex of degree four of one of two specified types. [Dominating-edge proof](dominating-edge.md) · [Combined-neighborhood theorem](edge-neighborhood.md) · [One-exception argument](one-exception.md)
