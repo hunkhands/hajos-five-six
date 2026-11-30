@@ -1,0 +1,16 @@
+bases=111 impossible=7 upper-colorings=0 tested=4881 paths=69 final-colorings=0 remaining=4812
+order 8, target 15, maximum 6, pair: 2613 rooted graphs
+bases=2613 impossible=78 upper-colorings=0 tested=103804 paths=2702 final-colorings=0 remaining=101102
+order 9, target 15, maximum 6, pair: 66313 rooted graphs
+bases=66313 impossible=580 upper-colorings=0 tested=2037127 paths=127274 final-colorings=0 remaining=1909853
+order 10, target 15, maximum 6, pair: 1207404 rooted graphs
+bases=1207404 impossible=4505 upper-colorings=502 tested=21030941 paths=3457086 final-colorings=0 remaining=17573855
+order 11, target 15, maximum 6, pair: 10402290 rooted graphs
+bases=10402290 impossible=12058 upper-colorings=1010903 tested=71465806 paths=27430255 final-colorings=0 remaining=44035551
+order 12, target 15, maximum 6, pair: 23536528 rooted graphs
+bases=23536528 impossible=7819 upper-colorings=18522096 tested=25363682 paths=14900877 final-colorings=0 remaining=10462805
+order 13, target 15, maximum 6, pair: 6148590 rooted graphs
+bases=6148590 impossible=743 upper-colorings=6100503 tested=611154 paths=210028 final-colorings=0 remaining=401126
+order 14, target 15, maximum 6, pair: 221956 rooted graphs
+bases=221956 impossible=0 upper-colorings=155089 tested=1583 paths=0 final-colorings=1583 remaining=0
+order 15, target 15, maximum 6, pair: 0 rooted graphs

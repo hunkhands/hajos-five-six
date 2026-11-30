@@ -1,0 +1,8 @@
+bases=13895 impossible=2129 upper-colorings=0 tested=705692 paths=220004 final-colorings=0 remaining=485688
+order 11, target 14, maximum 9, clique: 372449 rooted graphs
+bases=372449 impossible=68 upper-colorings=0 tested=5316848 paths=3089199 final-colorings=0 remaining=2227649
+order 12, target 14, maximum 9, clique: 1614010 rooted graphs
+bases=1614010 impossible=3765 upper-colorings=15 tested=10035261 paths=8447330 final-colorings=0 remaining=1587931
+order 13, target 14, maximum 9, clique: 1182515 rooted graphs
+bases=1182515 impossible=14916 upper-colorings=723960 tested=29899 paths=946 final-colorings=28953 remaining=0
+order 14, target 14, maximum 9, clique: 0 rooted graphs

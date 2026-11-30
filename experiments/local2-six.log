@@ -1,0 +1,67 @@
+bases=1 base subdivisions=0 common colorings=1 SAT closures=0 unresolved=0
+bases=2 base subdivisions=0 common colorings=2 SAT closures=0 unresolved=0
+no common coloring base=GQjRv{ safe neighborhoods=56 rounds=43
+bases=3 base subdivisions=0 common colorings=2 SAT closures=1 unresolved=0
+no common coloring base=HQyurzU safe neighborhoods=70 rounds=29
+no common coloring base=HQyurji safe neighborhoods=54 rounds=28
+no common coloring base=HQjdqzu safe neighborhoods=70 rounds=30
+local obstruction level=2 base=HQhTVh] whole=RQhTVh]{Qt[WyGbWDkCN?Hw@N?Dh?? outside=10
+no common coloring base=HQhTVh] safe neighborhoods=201 rounds=139
+local obstruction level=2 base=HQjUjqm whole=PQjUjqmduMSkbWgwP[AN?Dw? outside=8
+local obstruction level=2 base=HQhTUh} whole=OQhTUh}irpLcNGYWFK@Z? outside=7
+bases=100 base subdivisions=0 common colorings=57 SAT closures=40 unresolved=0
+bases=200 base subdivisions=0 common colorings=127 SAT closures=70 unresolved=0
+bases=300 base subdivisions=0 common colorings=211 SAT closures=86 unresolved=0
+bases=400 base subdivisions=0 common colorings=294 SAT closures=103 unresolved=0
+bases=500 base subdivisions=0 common colorings=374 SAT closures=123 unresolved=0
+bases=600 base subdivisions=0 common colorings=462 SAT closures=135 unresolved=0
+bases=700 base subdivisions=0 common colorings=539 SAT closures=158 unresolved=0
+inconclusive base=JCOceqtZb[_ safe neighborhoods=845 rounds=1001
+bases=800 base subdivisions=0 common colorings=622 SAT closures=174 unresolved=1
+bases=900 base subdivisions=0 common colorings=701 SAT closures=195 unresolved=1
+bases=1000 base subdivisions=0 common colorings=785 SAT closures=211 unresolved=1
+bases=1100 base subdivisions=0 common colorings=870 SAT closures=226 unresolved=1
+bases=1200 base subdivisions=0 common colorings=954 SAT closures=242 unresolved=1
+bases=1300 base subdivisions=0 common colorings=1046 SAT closures=250 unresolved=1
+bases=1400 base subdivisions=0 common colorings=1129 SAT closures=267 unresolved=1
+inconclusive base=JCQRDi[YrT_ safe neighborhoods=1101 rounds=1001
+bases=1500 base subdivisions=0 common colorings=1213 SAT closures=282 unresolved=2
+bases=1600 base subdivisions=0 common colorings=1294 SAT closures=301 unresolved=2
+inconclusive base=JCQR@RsfrV? safe neighborhoods=775 rounds=1001
+bases=1700 base subdivisions=0 common colorings=1375 SAT closures=319 unresolved=3
+inconclusive base=JCQR@R[lrV? safe neighborhoods=956 rounds=1001
+local obstruction level=2 base=JCQRCi{YrT_ whole=YCQRCi{YrTbdDscsOyCk_Lg?sg?ho@h_@[_?Di??x_?Id??TK??Dk??? outside=15
+bases=1800 base subdivisions=0 common colorings=1453 SAT closures=339 unresolved=4
+local obstruction level=2 base=JCQbQpilTi_ whole=TCQbQpilTicVHkHiQUCdOQ[@XGBS_@V?@bO? outside=10
+bases=1900 base subdivisions=0 common colorings=1533 SAT closures=358 unresolved=4
+bases=2000 base subdivisions=0 common colorings=1613 SAT closures=378 unresolved=4
+local obstruction level=2 base=JCOcePkLf~_ whole=MCOcePkLf~erZIqQ? outside=3
+bases=2100 base subdivisions=0 common colorings=1694 SAT closures=396 unresolved=4
+inconclusive base=JCQRCiwZr]_ safe neighborhoods=722 rounds=1001
+bases=2200 base subdivisions=0 common colorings=1779 SAT closures=410 unresolved=5
+bases=2300 base subdivisions=0 common colorings=1871 SAT closures=418 unresolved=5
+bases=2400 base subdivisions=0 common colorings=1966 SAT closures=423 unresolved=5
+bases=2500 base subdivisions=0 common colorings=2061 SAT closures=428 unresolved=5
+inconclusive base=KCOcbPKkcmLm safe neighborhoods=2374 rounds=647
+bases=2600 base subdivisions=0 common colorings=2151 SAT closures=437 unresolved=6
+inconclusive base=K?aJAcrrDwM] safe neighborhoods=1626 rounds=1001
+bases=2700 base subdivisions=0 common colorings=2245 SAT closures=442 unresolved=7
+inconclusive base=KCOccfWZDhLy safe neighborhoods=1390 rounds=1001
+inconclusive base=KCOcePkLatUy safe neighborhoods=1287 rounds=1001
+bases=2800 base subdivisions=0 common colorings=2336 SAT closures=449 unresolved=9
+bases=2900 base subdivisions=0 common colorings=2427 SAT closures=458 unresolved=9
+inconclusive base=K?`D@oxT]k|p safe neighborhoods=753 rounds=1001
+bases=3000 base subdivisions=0 common colorings=2520 SAT closures=464 unresolved=10
+bases=3100 base subdivisions=0 common colorings=2611 SAT closures=473 unresolved=10
+inconclusive base=KCOecpcJeclm safe neighborhoods=2348 rounds=1001
+bases=3200 base subdivisions=0 common colorings=2703 SAT closures=480 unresolved=11
+bases=3300 base subdivisions=0 common colorings=2796 SAT closures=487 unresolved=11
+bases=3400 base subdivisions=0 common colorings=2884 SAT closures=499 unresolved=11
+bases=3500 base subdivisions=0 common colorings=2982 SAT closures=501 unresolved=11
+inconclusive base=L?`CPaIXBazbL{ safe neighborhoods=1840 rounds=1001
+inconclusive base=L?`@CPOlbdLwv\ safe neighborhoods=974 rounds=1001
+bases=3600 base subdivisions=0 common colorings=3077 SAT closures=504 unresolved=13
+bases=3700 base subdivisions=0 common colorings=3175 SAT closures=506 unresolved=13
+bases=3800 base subdivisions=0 common colorings=3271 SAT closures=510 unresolved=13
+bases=3900 base subdivisions=0 common colorings=3368 SAT closures=513 unresolved=13
+complete bases=3903 base subdivisions=0 common colorings=3371 SAT closures=513 unresolved=13
