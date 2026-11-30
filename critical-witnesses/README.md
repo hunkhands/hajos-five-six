@@ -1,0 +1,3 @@
+# Subdivision certificates for the critical-graph catalogue
+
+Each compressed file contains the witnesses for one graph order and chromatic number in original catalogue order. The catalogue manifest records counts and uncompressed SHA-256 digests for both graphs and paths. The replay downloads the corresponding published graphs and compares every witness against its original edges. All witness files are included in either research archive on the release. [Replay](../replay_catalogue.py) · [Catalogue manifest](../critical-catalogue.json) · [Research archives](https://github.com/hunkhands/hajos-five-six/releases/tag/v1)
